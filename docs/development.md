@@ -22,7 +22,7 @@ gradle check
 gradle verifyPlugin
 ```
 
-`verifyPlugin` checks compatibility against the same IDEA build used to compile the plugin (`263.7307.200`).
+`verifyPlugin` checks compatibility against the same IDEA build used to compile the plugin (`263.7307.353`).
 
 ## Transport tests
 
