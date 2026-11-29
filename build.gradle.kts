@@ -52,7 +52,7 @@ dependencies {
     }
 
     intellijPlatform {
-        intellijIdeaUltimate("263.7307.200")
+        intellijIdeaUltimate("263.7307.353")
         bundledPlugin("com.intellij.mcpServer")
         testFramework(TestFrameworkType.Platform)
     }

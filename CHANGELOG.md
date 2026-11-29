@@ -12,6 +12,7 @@ License: see LICENSE in the repository root.
 
 ### Changed
 
+- Target IntelliJ IDEA 2026.3.0.1 build `263.7307.353` for compilation, sandbox execution and plugin verification, including JetBrains' Java4Shell (CVE-2026-114938) mitigation.
 - Update Gradle to 9.9.2 for daemon-registry, TestKit temporary-directory and dependency-verification security fixes.
 
 ## [2026.1.9] - 2026-11-07
