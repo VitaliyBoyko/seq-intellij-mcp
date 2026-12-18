@@ -6,15 +6,15 @@ License: see LICENSE in the repository root.
 
 # Development and testing
 
-Install Java 25 and Gradle 9.9.2, and put Gradle's `bin` directory on `PATH`.
+Install Java 25 and Gradle 9.9.4, and put Gradle's `bin` directory on `PATH`.
 The build checks the Gradle version. CI installs the same version through
 `gradle/actions/setup-gradle`; no Gradle distribution or wrapper is bundled here.
 If importing into IntelliJ IDEA, select the local Gradle installation under
 `Settings | Build, Execution, Deployment | Build Tools | Gradle`.
 
 Obtain Gradle from its [official distribution page](https://gradle.org/releases/).
-For Gradle 9.9.2's binary ZIP, verify SHA-256 before extracting:
-`971fcd7150ca4ba04852c0b2ca0d2d0ab9468e14b03473eab19528809914c76b`.
+For Gradle 9.9.4's binary ZIP, verify SHA-256 before extracting:
+`b2e9488498a2495d12f499d55c9a16fc48b1961ef051d384e13276e333de9f9b`.
 
 ```bash
 gradle runIde
